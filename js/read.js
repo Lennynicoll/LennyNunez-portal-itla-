@@ -22,6 +22,9 @@ Portal.Listado = (() => {
         <td>${Portal.escapar(est.nombre)} ${Portal.escapar(est.apellido)}</td>
         <td>${Portal.escapar(est.carrera)}</td>
         <td>${Portal.escapar(est.correo)}</td>
+        <td class="acciones-fila">
+          <button type="button" class="btn btn-secundario btn-pequeno" data-accion="editar" data-id="${est.id}">Editar</button>
+        </td>
       </tr>`;
   }
 

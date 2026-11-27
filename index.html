@@ -17,6 +17,47 @@
 
     <section id="seccion-formulario" class="tarjeta">
       <h2>Registro de estudiante</h2>
+      <form id="form-estudiante" novalidate>
+        <input type="hidden" id="est-id">
+
+        <div class="fila">
+          <div class="campo">
+            <label for="est-matricula">Matrícula</label>
+            <input type="text" id="est-matricula" placeholder="2025-1878" maxlength="9" autocomplete="off">
+            <small class="error" data-error="matricula"></small>
+          </div>
+          <div class="campo">
+            <label for="est-correo">Correo electrónico</label>
+            <input type="email" id="est-correo" placeholder="usuario@itla.edu.do" autocomplete="off">
+            <small class="error" data-error="correo"></small>
+          </div>
+        </div>
+
+        <div class="fila">
+          <div class="campo">
+            <label for="est-nombre">Nombre</label>
+            <input type="text" id="est-nombre" maxlength="40" autocomplete="off">
+            <small class="error" data-error="nombre"></small>
+          </div>
+          <div class="campo">
+            <label for="est-apellido">Apellido</label>
+            <input type="text" id="est-apellido" maxlength="40" autocomplete="off">
+            <small class="error" data-error="apellido"></small>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="est-carrera">Carrera</label>
+          <select id="est-carrera">
+            <option value="">Seleccione una carrera</option>
+          </select>
+          <small class="error" data-error="carrera"></small>
+        </div>
+
+        <div class="acciones">
+          <button type="submit" id="btn-guardar" class="btn btn-primario">Guardar</button>
+        </div>
+      </form>
     </section>
 
     <section id="seccion-listado" class="tarjeta">
@@ -29,5 +70,7 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/create.js"></script>
 </body>
 </html>

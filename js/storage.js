@@ -37,5 +37,18 @@ Portal.Storage = (() => {
     return estudiante;
   }
 
-  return { todos, buscarPorMatricula, crear };
+  function obtener(id) {
+    return todos().find(est => est.id === id) || null;
+  }
+
+  function actualizar(id, datos) {
+    const lista = todos();
+    const indice = lista.findIndex(est => est.id === id);
+    if (indice === -1) return null;
+    lista[indice] = { ...lista[indice], ...datos, modificado: new Date().toISOString() };
+    guardarTodos(lista);
+    return lista[indice];
+  }
+
+  return { todos, buscarPorMatricula, crear, obtener, actualizar };
 })();

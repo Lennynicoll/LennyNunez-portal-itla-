@@ -14,6 +14,8 @@ No requiere instalación: abre `index.html` en el navegador. Los datos se guarda
 index.html        Página principal
 css/styles.css    Estilos
 js/main.js        Núcleo (namespace Portal) y utilidades
+js/storage.js     Persistencia en localStorage
+js/create.js      Formulario y validación (Create)
 ```
 
 ## Flujo de ramas (Git Flow)
@@ -28,3 +30,4 @@ js/main.js        Núcleo (namespace Portal) y utilidades
 ## Funcionalidades
 
 - Estructura base del portal (HTML, estilos y núcleo JS).
+- **Crear** estudiantes con validación de matrícula (única, formato AAAA-NNNN), nombre, apellido, correo y carrera.

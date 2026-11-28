@@ -130,3 +130,10 @@ th, td { text-align: left; padding: .65rem .75rem; border-bottom: 1px solid var(
 thead th { background: var(--azul-claro); color: var(--azul); white-space: nowrap; }
 tbody tr:hover { background: #f8faff; }
 .vacio { text-align: center; color: #5b6573; padding: 1rem 0; }
+
+/* ---------- Edición ---------- */
+.btn-secundario { background: #e4e7ec; color: var(--texto); }
+.btn-secundario:hover { background: #d3d8e0; }
+.btn-pequeno { padding: .35rem .8rem; font-size: .85rem; }
+.acciones-fila { display: flex; gap: .4rem; }
+tr.en-edicion { background: #fff8e1; }

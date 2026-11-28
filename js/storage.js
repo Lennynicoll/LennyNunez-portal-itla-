@@ -50,5 +50,13 @@ Portal.Storage = (() => {
     return lista[indice];
   }
 
-  return { todos, buscarPorMatricula, crear, obtener, actualizar };
+  function eliminar(id) {
+    const lista = todos();
+    const restantes = lista.filter(est => est.id !== id);
+    if (restantes.length === lista.length) return false;
+    guardarTodos(restantes);
+    return true;
+  }
+
+  return { todos, buscarPorMatricula, crear, obtener, actualizar, eliminar };
 })();

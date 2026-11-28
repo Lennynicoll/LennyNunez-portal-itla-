@@ -137,3 +137,17 @@ tbody tr:hover { background: #f8faff; }
 .btn-pequeno { padding: .35rem .8rem; font-size: .85rem; }
 .acciones-fila { display: flex; gap: .4rem; }
 tr.en-edicion { background: #fff8e1; }
+
+/* ---------- Eliminación ---------- */
+.btn-peligro { background: var(--error); color: #fff; }
+.btn-peligro:hover { background: #8f1c12; }
+.dialogo {
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  max-width: 420px;
+  width: 90%;
+}
+.dialogo::backdrop { background: rgba(15, 23, 42, .45); }
+.dialogo h3 { margin-top: 0; color: var(--error); }
+.dialogo .acciones { justify-content: flex-end; }

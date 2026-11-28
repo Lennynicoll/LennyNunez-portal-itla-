@@ -24,6 +24,7 @@ Portal.Listado = (() => {
         <td>${Portal.escapar(est.correo)}</td>
         <td class="acciones-fila">
           <button type="button" class="btn btn-secundario btn-pequeno" data-accion="editar" data-id="${est.id}">Editar</button>
+          <button type="button" class="btn btn-peligro btn-pequeno" data-accion="eliminar" data-id="${est.id}">Eliminar</button>
         </td>
       </tr>`;
   }

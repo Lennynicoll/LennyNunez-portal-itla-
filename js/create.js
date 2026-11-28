@@ -48,12 +48,29 @@ Portal.Formulario = (() => {
     });
   }
 
+  function idEnEdicion() {
+    const valor = Portal.$('#est-id').value;
+    return valor ? Number(valor) : null;
+  }
+
   function limpiar() {
     Portal.$('#form-estudiante').reset();
+    Portal.$('#est-id').value = '';
+    Portal.$('#btn-guardar').textContent = 'Guardar';
+    Portal.$('#btn-cancelar').hidden = true;
     mostrarErrores({});
   }
 
-  return { leer, mostrarErrores, limpiar };
+  // Carga un estudiante en el formulario para editarlo.
+  function rellenar(estudiante) {
+    mostrarErrores({});
+    Portal.$('#est-id').value = estudiante.id;
+    campos.forEach(campo => { Portal.$(`#est-${campo}`).value = estudiante[campo]; });
+    Portal.$('#btn-guardar').textContent = 'Actualizar';
+    Portal.$('#btn-cancelar').hidden = false;
+  }
+
+  return { leer, mostrarErrores, limpiar, idEnEdicion, rellenar };
 })();
 
 Portal.alIniciar(() => {
@@ -65,16 +82,22 @@ Portal.alIniciar(() => {
   formulario.addEventListener('submit', evento => {
     evento.preventDefault();
     const datos = Portal.Formulario.leer();
-    const errores = Portal.validar(datos);
+    const idEdicion = Portal.Formulario.idEnEdicion();
+    const errores = Portal.validar(datos, idEdicion);
     Portal.Formulario.mostrarErrores(errores);
     if (Object.keys(errores).length > 0) {
       Portal.mostrarMensaje('Revise los campos marcados.', 'error');
       return;
     }
 
-    Portal.Storage.crear(datos);
+    if (idEdicion !== null) {
+      Portal.Storage.actualizar(idEdicion, datos);
+      Portal.mostrarMensaje('Estudiante actualizado correctamente.');
+    } else {
+      Portal.Storage.crear(datos);
+      Portal.mostrarMensaje('Estudiante registrado correctamente.');
+    }
     Portal.Formulario.limpiar();
-    Portal.mostrarMensaje('Estudiante registrado correctamente.');
     document.dispatchEvent(new CustomEvent('estudiantes:cambio'));
   });
 });

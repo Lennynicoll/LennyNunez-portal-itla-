@@ -18,6 +18,7 @@ js/storage.js     Persistencia en localStorage
 js/create.js      Formulario y validación (Create)
 js/read.js        Listado y búsqueda (Read)
 js/update.js      Edición de estudiantes (Update)
+js/delete.js      Eliminación con confirmación (Delete)
 ```
 
 ## Flujo de ramas (Git Flow)
@@ -35,3 +36,4 @@ js/update.js      Edición de estudiantes (Update)
 - **Crear** estudiantes con validación de matrícula (única, formato AAAA-NNNN), nombre, apellido, correo y carrera.
 - **Listar** estudiantes en una tabla con contador y búsqueda en tiempo real (ignora tildes y mayúsculas).
 - **Editar** estudiantes: el formulario cambia a modo "Actualizar" y mantiene la validación (la matrícula sigue siendo única).
+- **Eliminar** estudiantes con un cuadro de confirmación.

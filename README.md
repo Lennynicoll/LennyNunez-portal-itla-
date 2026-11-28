@@ -16,6 +16,7 @@ css/styles.css    Estilos
 js/main.js        Núcleo (namespace Portal) y utilidades
 js/storage.js     Persistencia en localStorage
 js/create.js      Formulario y validación (Create)
+js/read.js        Listado y búsqueda (Read)
 ```
 
 ## Flujo de ramas (Git Flow)
@@ -31,3 +32,4 @@ js/create.js      Formulario y validación (Create)
 
 - Estructura base del portal (HTML, estilos y núcleo JS).
 - **Crear** estudiantes con validación de matrícula (única, formato AAAA-NNNN), nombre, apellido, correo y carrera.
+- **Listar** estudiantes en una tabla con contador y búsqueda en tiempo real (ignora tildes y mayúsculas).

@@ -61,7 +61,25 @@
     </section>
 
     <section id="seccion-listado" class="tarjeta">
-      <h2>Estudiantes registrados</h2>
+      <h2>Estudiantes registrados <span id="contador" class="contador">0</span></h2>
+      <div class="barra-busqueda">
+        <label for="buscador" class="solo-lectura">Buscar estudiante</label>
+        <input type="search" id="buscador" placeholder="Buscar por matrícula, nombre, carrera o correo...">
+      </div>
+      <div class="tabla-contenedor">
+        <table id="tabla-estudiantes">
+          <thead>
+            <tr>
+              <th>Matrícula</th>
+              <th>Nombre completo</th>
+              <th>Carrera</th>
+              <th>Correo</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-cuerpo"></tbody>
+        </table>
+      </div>
+      <p id="sin-resultados" class="vacio" hidden>No hay estudiantes para mostrar.</p>
     </section>
   </main>
 
@@ -72,5 +90,6 @@
   <script src="js/main.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/create.js"></script>
+  <script src="js/read.js"></script>
 </body>
 </html>

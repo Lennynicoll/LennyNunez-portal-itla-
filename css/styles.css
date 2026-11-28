@@ -62,3 +62,40 @@ body {
   font-size: .85rem;
   padding: 1.5rem 1rem;
 }
+
+/* ---------- Formulario ---------- */
+.fila {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.campo { margin-bottom: 1rem; display: flex; flex-direction: column; }
+.campo label { font-weight: 600; margin-bottom: .3rem; font-size: .9rem; }
+.campo input,
+.campo select {
+  padding: .6rem .7rem;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  font: inherit;
+  background: #fff;
+}
+.campo input:focus,
+.campo select:focus {
+  outline: 2px solid var(--azul);
+  border-color: var(--azul);
+}
+.campo.con-error input,
+.campo.con-error select { border-color: var(--error); }
+.error { color: var(--error); min-height: 1.1em; font-size: .8rem; margin-top: .2rem; }
+
+.acciones { display: flex; gap: .75rem; flex-wrap: wrap; }
+.btn {
+  border: 0;
+  border-radius: 6px;
+  padding: .6rem 1.2rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primario { background: var(--azul); color: #fff; }
+.btn-primario:hover { background: #082d6b; }

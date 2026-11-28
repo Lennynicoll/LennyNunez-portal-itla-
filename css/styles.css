@@ -1,0 +1,64 @@
+:root {
+  --azul: #0b3d91;
+  --azul-claro: #e8eefb;
+  --gris: #f4f5f7;
+  --texto: #1f2933;
+  --borde: #d3d9e3;
+  --exito: #1b7f4b;
+  --error: #b42318;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--gris);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+.encabezado {
+  background: var(--azul);
+  color: #fff;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+.encabezado h1 { margin: 0; font-size: 1.8rem; }
+.encabezado p { margin: .25rem 0 0; opacity: .85; }
+
+.contenedor {
+  max-width: 960px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.tarjeta {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+}
+.tarjeta h2 {
+  margin-top: 0;
+  color: var(--azul);
+  font-size: 1.2rem;
+}
+
+.mensaje {
+  padding: .75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.mensaje-ok { background: #e3f6ec; color: var(--exito); }
+.mensaje-error { background: #fdecea; color: var(--error); }
+
+.pie {
+  text-align: center;
+  color: #5b6573;
+  font-size: .85rem;
+  padding: 1.5rem 1rem;
+}
